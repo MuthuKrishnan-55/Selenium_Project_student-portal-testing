@@ -1,0 +1,8 @@
+com\testing\FeeCalculatorPageTest.class
+com\pages\LoginPage.class
+com\pages\FeedBackPage.class
+com\pages\CourseEnquiryPage.class
+com\testing\FeedBackPageTest.class
+com\testing\CourseEnquiryPageTest.class
+com\testing\LoginPageTest.class
+com\pages\FeeCalculatorPage.class

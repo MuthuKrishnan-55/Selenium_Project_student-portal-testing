@@ -1,0 +1,260 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>36/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jun 08 08:55:12 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>52 seconds (52382 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.verifypagetitle()'><b>verifypagetitle</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.mobileplaceholderBox()'><b>mobileplaceholderBox</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.selectLearningmode()'><b>selectLearningmode</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.calculatewithoutdiscount()'><b>calculatewithoutdiscount</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.verifydisplayplaceholder()'><b>verifydisplayplaceholder</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.titleTest()'><b>titleTest</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.submitwithoutconfirmbox()'><b>submitwithoutconfirmbox</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validatePasswordplaceHolTest()'><b>validatePasswordplaceHolTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.invalidemail()'><b>invalidemail</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.submitwithoutdata()'><b>submitwithoutdata</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.submitfeedback()'><b>submitfeedback</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.verifycommentplaceholder()'><b>verifycommentplaceholder</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateinvaliPasswordTest()'><b>validateinvaliPasswordTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateWithoutPasswordTest()'><b>validateWithoutPasswordTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.withoutLearningmode()'><b>withoutLearningmode</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.calculatefullstackfee()'><b>calculatefullstackfee</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.verifydisplayplaceholder()'><b>verifydisplayplaceholder</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.studentNameplaceholderBox()'><b>studentNameplaceholderBox</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.emailplaceholderBox()'><b>emailplaceholderBox</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.withoutCourse()'><b>withoutCourse</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateTitlePageTest()'><b>validateTitlePageTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateUsernameplaceHolTest()'><b>validateUsernameplaceHolTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.calculatewithoutcourse()'><b>calculatewithoutcourse</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.submitwithoutrating()'><b>submitwithoutrating</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateWithoutUsernameTest()'><b>validateWithoutUsernameTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateinvalidUsernameTest()'><b>validateinvalidUsernameTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.discountbelowzero()'><b>discountbelowzero</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.SubmitwithoutemailBox()'><b>SubmitwithoutemailBox</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.discountabovesixty()'><b>discountabovesixty</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.submitlessthan10character()'><b>submitlessthan10character</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.FeedBackPageTest.verifypagetitle()'><b>verifypagetitle</b><br>Test class: com.testing.FeedBackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedBackPageTest@2aa5fe93</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.validateEmptyBox()'><b>validateEmptyBox</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.alphabetindiscount()'><b>alphabetindiscount</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.validateValidcredentialsTest()'><b>validateValidcredentialsTest</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@5c1a8622</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.calculateSoftwareTestFee()'><b>calculateSoftwareTestFee</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@3b2cf7ab</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.invalidemobile()'><b>invalidemobile</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@7d68ef40</td></tr>
+</table><p>
+</body>
+</html>
